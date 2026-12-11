@@ -1,0 +1,10 @@
+@import './styles/common.css';
+@import './styles/header.css';
+@import './styles/hero.css';
+@import './styles/education.css';
+@import './styles/skills.css';
+@import './styles/projects.css';
+@import './styles/certificates.css';
+@import './styles/contact.css';
+@import './styles/footer.css';
+@import './styles/modal.css';

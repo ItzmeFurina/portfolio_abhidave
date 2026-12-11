@@ -1,0 +1,147 @@
+.education-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.education-grid > .reveal:nth-child(2) {
+  --reveal-delay: 90ms;
+}
+
+.education-card,
+.achievement-card {
+  min-height: 225px;
+  padding: 26px;
+}
+
+.education-icon {
+  position: absolute;
+  top: 20px;
+  right: 20px;
+  color: var(--accent-text);
+}
+
+.education-card h3 {
+  color: var(--heading);
+  font-size: 19px;
+  line-height: 1.5;
+  margin: 20px 0 8px;
+  font-weight: 550;
+}
+
+.education-card p,
+.achievement-item p {
+  color: var(--muted);
+  font-size: 14px;
+  line-height: 1.7;
+}
+
+.education-meta {
+  position: absolute;
+  bottom: 18px;
+  left: 26px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: var(--quiet);
+  font-size: 12px;
+}
+
+.education-dot {
+  width: 3px;
+  height: 3px;
+  background: var(--accent-text);
+  border-radius: 50%;
+}
+
+.achievement-card {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 17px;
+}
+
+.achievement-top {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  color: var(--accent-text);
+  margin-bottom: 1px;
+}
+
+.achievement-item {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  position: relative;
+  z-index: 1;
+}
+
+.achievement-star {
+  color: var(--accent-text);
+  font-size: 20px;
+}
+
+.achievement-item h3 {
+  color: var(--heading);
+  margin: 0 0 2px;
+  font-size: 16px;
+  font-weight: 550;
+}
+
+.achievement-watermark {
+  position: absolute;
+  right: -9px;
+  bottom: -28px;
+  color: var(--watermark);
+  font-size: 80px;
+}
+
+@media (max-width: 680px) {
+  .education-grid {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 12px;
+  }
+
+  .education-card,
+  .achievement-card {
+    min-height: 180px;
+    padding: 20px;
+  }
+
+  .education-icon {
+    top: 15px;
+    right: 14px;
+  }
+
+  .education-card h3 {
+    font-size: 17px;
+  }
+
+  .education-meta {
+    left: 20px;
+    bottom: 15px;
+    flex-wrap: wrap;
+    gap: 5px;
+    font-size: 12px;
+  }
+
+  .achievement-card {
+    gap: 12px;
+  }
+
+  .achievement-item {
+    gap: 7px;
+  }
+
+  .achievement-item h3 {
+    font-size: 15px;
+  }
+}
+
+@media (max-width: 380px) {
+  .education-meta {
+    max-width: 170px;
+    line-height: 1.5;
+  }
+}
