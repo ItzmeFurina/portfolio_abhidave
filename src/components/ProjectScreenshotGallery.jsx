@@ -5,7 +5,15 @@ import { ChevronLeft, ChevronRight, Maximize2, X } from 'lucide-react'
 const getScreenshotNumber = (src) => {
   const filename = src.split('/').pop() ?? ''
   const match = filename.match(/^(\d+)(?=\.)/)
-  return match ? Number(match[1]) : Number.MAX_SAFE_INTEGER
+  if (match) return Number(match[1])
+
+  const groupedMatch = filename.match(/^(user|admin)(\d+)(?=\.)/i)
+  if (groupedMatch) {
+    const groupNumber = groupedMatch[1].toLowerCase() === 'user' ? 100 : 200
+    return groupNumber + Number(groupedMatch[2])
+  }
+
+  return Number.MAX_SAFE_INTEGER
 }
 
 const formatNumber = (number) => String(number).padStart(2, '0')

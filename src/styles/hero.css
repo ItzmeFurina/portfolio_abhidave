@@ -70,13 +70,6 @@
   line-height: 1.5;
 }
 
-.hero-profile-location {
-  margin: 4px 0 0;
-  color: var(--muted);
-  font-size: 13px;
-  line-height: 1.5;
-}
-
 .hero-intro {
   max-width: 620px;
   margin: 21px 0 0;
@@ -306,9 +299,6 @@
     font-size: 14px;
   }
 
-  .hero-profile-location {
-    font-size: 12px;
-  }
 }
 
 @media (max-width: 720px) {

@@ -12,7 +12,7 @@ export default function ProjectsSection({ github, projects }) {
       <SectionHeader
         number="03"
         eyebrow="Project"
-        title={<>Things I&apos;ve <span>built.</span></>}
+        title={<>Projects I&apos;ve <span>worked on</span></>}
         description="A selection of academic and personal projects—each one a chance to learn something new."
       />
       <div className="projects-grid">
@@ -25,9 +25,16 @@ export default function ProjectsSection({ github, projects }) {
           />
         ))}
       </div>
-      <a className="all-work-link" href={github} target="_blank" rel="noreferrer">
-        More on GitHub <ArrowUpRightIcon />
-      </a>
+      <div className="github-cta reveal">
+        <h3>For more of my works, visit my GitHub</h3>
+        <a className="github-cta-button" href={github} target="_blank" rel="noreferrer">
+          <svg className="github-brand-icon" aria-hidden="true" focusable="false">
+            <use href="/icons.svg#github-icon" />
+          </svg>
+          <span>View on GitHub</span>
+          <ArrowUpRightIcon />
+        </a>
+      </div>
       {selectedProject && (
         <DetailModal
           github={github}

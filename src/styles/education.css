@@ -36,6 +36,10 @@
   line-height: 1.7;
 }
 
+.achievement-item p {
+  white-space: pre-line;
+}
+
 .education-meta {
   position: absolute;
   bottom: 18px;

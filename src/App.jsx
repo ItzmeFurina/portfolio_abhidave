@@ -8,6 +8,7 @@ import {
   navigation,
   profile,
   projects,
+  resumeUrl,
   skillGroups,
   skillsDescription,
 } from './data/portfolio'
@@ -20,6 +21,7 @@ import EducationSection from './sections/EducationSection'
 import HeroSection from './sections/HeroSection'
 import ProjectsSection from './sections/ProjectsSection'
 import SkillsSection from './sections/SkillsSection'
+import PortfolioAssistant from './components/PortfolioAssistant'
 
 export default function App() {
   const [menuOpen, setMenuOpen] = useState(false)
@@ -46,6 +48,7 @@ export default function App() {
         <ContactSection profile={profile} />
       </main>
       <SiteFooter name={profile.shortName} />
+      <PortfolioAssistant resumeUrl={resumeUrl} />
     </div>
   )
 }

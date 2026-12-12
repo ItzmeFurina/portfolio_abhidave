@@ -30,16 +30,24 @@ export default function ProjectCard({ index, onOpen, project }) {
         aria-label={`View details for ${project.name}`}
       >
         <div className="project-art-no">PROJECT / {String(index + 1).padStart(2, '0')}</div>
-        <div className="project-art-visual">
-          <span className="art-orb orb-a" />
-          <span className="art-orb orb-b" />
-          <span className={`art-symbol${project.logo ? ' art-symbol-with-logo' : ''}`}>
-            {project.logo
-              ? <img className="project-art-logo" src={project.logo} alt="" width="58" height="58" />
-              : <Icon size={index === 0 ? 39 : 33} strokeWidth={1.4} />}
-          </span>
-          <span className="art-wordmark">{project.wordmark}</span>
-        </div>
+        {project.cardImage ? (
+          <>
+            <img className="project-art-image" src={project.cardImage} alt="" />
+            <span className="project-art-image-shade" aria-hidden="true" />
+            <span className="project-art-image-label">{project.wordmark}</span>
+          </>
+        ) : (
+          <div className="project-art-visual">
+            <span className="art-orb orb-a" />
+            <span className="art-orb orb-b" />
+            <span className={`art-symbol${project.logo ? ' art-symbol-with-logo' : ''}`}>
+              {project.logo
+                ? <img className="project-art-logo" src={project.logo} alt="" width="58" height="58" />
+                : <Icon size={index === 0 ? 39 : 33} strokeWidth={1.4} />}
+            </span>
+            <span className="art-wordmark">{project.wordmark}</span>
+          </div>
+        )}
         <span className="project-open"><ArrowUpRightIcon /></span>
       </button>
       <div className="project-info">

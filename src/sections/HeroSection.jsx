@@ -14,7 +14,6 @@ export default function HeroSection({ profile }) {
           <div className="hero-profile-summary">
             <h1 className="hero-profile-name">{profile.name}</h1>
             <p className="hero-profile-role">BSIT Student</p>
-            <p className="hero-profile-location">{profile.location}</p>
           </div>
         </div>
         <p className="hero-intro reveal reveal-delay-2">{profile.heroIntroduction}</p>

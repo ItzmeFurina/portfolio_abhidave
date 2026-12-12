@@ -3,12 +3,15 @@ export const profile = {
   shortName: 'Abhidave Tan',
   email: 'tanabhidave@gmail.com',
   github: 'https://github.com/ItzmeFurina',
-  location: 'Naic, Cavite · Philippines',
+  linkedin: 'https://www.linkedin.com/in/abhidave-tumulak-tan-8277b5445/',
+  facebook: 'https://www.facebook.com/abhidavetan06',
   heroIntroduction:
     "I'm a fourth-year BS Information Technology student at Cavite State University – Naic Campus. I'm interested in software development, web and mobile application development, and software quality assurance. I enjoy learning new technologies, building projects, and improving my skills through hands-on experience.",
   contactIntroduction:
     "I'm open to internship opportunities and conversations about building useful technology. Have a project or opportunity in mind?",
 }
+
+export const resumeUrl = '/file/Abhidave_Tan_OJT_Resume%20(3).pdf'
 
 export const navigation = [
   { label: 'Education', href: '#education' },
@@ -28,8 +31,10 @@ export const education = {
 }
 
 export const achievements = [
-  { title: "Dean's Lister", detail: 'Academic achievement' },
-  { title: "President's Lister", detail: 'Academic achievement' },
+  {
+    title: "President's Lister",
+    detail: '1st Year – 2nd Semester\n2nd Year – 1st Semester\n2nd Year – 2nd Semester\n3rd Year – 1st Semester\n3rd Year – 2nd Semester',
+  },
 ]
 
 export const skillGroups = [
@@ -115,6 +120,7 @@ export const projects = [
     technologies: ['Flutter', 'Firebase'],
     art: 'fiber',
     icon: 'layers',
+    logo: '/images/fibericon.png',
     wordmark: 'FiBER',
     note: 'Academic project',
     repositoryUrl: 'https://github.com/ItzmeFurina/Fiber',
@@ -128,6 +134,70 @@ export const projects = [
     ],
   },
   {
+    name: 'Pen or Pencil Recognition',
+    category: 'AI · Image classification',
+    description:
+      'An image classification app exploring browser-based machine learning for pen and pencil recognition.',
+    technologies: ['TypeScript', 'TensorFlow.js'],
+    art: 'ai',
+    icon: 'sparkles',
+    wordmark: 'P / P',
+    note: 'Personal project',
+    repositoryUrl: 'https://github.com/ItzmeFurina/AI_CLASSIFICATION_PEN_OR_PENCIL',
+    screenshots: [
+      '/Pen_Pencil/1.jpeg',
+      '/Pen_Pencil/2.jpeg',
+      '/Pen_Pencil/3.jpeg',
+      '/Pen_Pencil/4.jpeg',
+    ],
+  },
+  {
+    name: 'Paranormal Investigation – 3D Unity Game',
+    category: 'Game development · 3D',
+    description:
+      'A 3D Unity game where players explore mysterious environments and investigate paranormal activities through interactive gameplay.',
+    technologies: ['Unity', 'C#'],
+    art: 'paranormal',
+    icon: 'code',
+    wordmark: '3D GAME',
+    cardImage: '/3dPara/4.png',
+    note: 'Personal project',
+    repositoryUrl: 'https://github.com/ItzmeFurina/3D_PARA',
+    screenshots: [
+      '/3dPara/1.png',
+      '/3dPara/2.png',
+      '/3dPara/3.png',
+      '/3dPara/4.png',
+      '/3dPara/5.png',
+      '/3dPara/6.png',
+    ],
+  },
+  {
+    name: '2D Unity Game',
+    category: 'Game development · 2D',
+    description:
+      'A 2D RPG developed using Unity and C#, featuring exploration, turn-based combat, inventory management, and interactive gameplay.',
+    technologies: ['Unity', 'C#'],
+    art: 'unity-2d',
+    icon: 'code',
+    wordmark: '2D GAME',
+    cardImage: '/2dGame/6.png',
+    note: 'Personal project',
+    screenshots: [
+      '/2dGame/1.png',
+      '/2dGame/2.png',
+      '/2dGame/3.png',
+      '/2dGame/4.png',
+      '/2dGame/5.png',
+      '/2dGame/6.png',
+      '/2dGame/7.png',
+      '/2dGame/8.png',
+      '/2dGame/9.png',
+      '/2dGame/10.png',
+      '/2dGame/11.png',
+    ],
+  },
+  {
     name: 'Barangay Profiling System',
     category: 'Web · Community information',
     description:
@@ -136,6 +206,7 @@ export const projects = [
     art: 'barangay',
     icon: 'database',
     wordmark: 'BARANGAY',
+    cardImage: '/barangay/1.png',
     note: 'Personal project',
     repositoryUrl: 'https://github.com/ItzmeFurina/barangay_Profilling',
     screenshots: [
@@ -167,8 +238,37 @@ export const projects = [
     art: 'complaint',
     icon: 'send',
     wordmark: 'CVSU',
+    cardImage: '/ComplaintS/1.jpeg',
     note: 'Personal project',
     repositoryUrl: 'https://github.com/ItzmeFurina/CVSU-COMPLAINT-SYSTEM',
+    screenshots: [
+      '/ComplaintS/1.jpeg',
+      '/ComplaintS/2.jpeg',
+      '/ComplaintS/user1.png',
+      '/ComplaintS/user2.png',
+      '/ComplaintS/user3.png',
+      '/ComplaintS/user4.png',
+      '/ComplaintS/user5.png',
+      '/ComplaintS/user6.png',
+      '/ComplaintS/user7.png',
+      '/ComplaintS/user8.png',
+      '/ComplaintS/user9.png',
+      '/ComplaintS/user10.png',
+      '/ComplaintS/admin1.png',
+      '/ComplaintS/admin2.png',
+      '/ComplaintS/admin3.png',
+      '/ComplaintS/admin4.png',
+      '/ComplaintS/admin5.png',
+      '/ComplaintS/admin6.png',
+      '/ComplaintS/admin7.png',
+      '/ComplaintS/admin8.png',
+      '/ComplaintS/admin9.png',
+      '/ComplaintS/admin10.png',
+      '/ComplaintS/admin11.png',
+      '/ComplaintS/admin12.png',
+      '/ComplaintS/admin13.png',
+      '/ComplaintS/admin14.png',
+    ],
   },
   {
     name: 'Sleep Tracker',
@@ -179,37 +279,16 @@ export const projects = [
     art: 'sleep',
     icon: 'moon',
     wordmark: 'SLEEP',
+    cardImage: '/sleepTracker/1.png',
     note: 'Personal project',
     repositoryUrl: 'https://github.com/ItzmeFurina/sleepTracker',
-  },
-  {
-    name: 'Pen or Pencil Recognition',
-    category: 'AI · Image classification',
-    description:
-      'An image classification app exploring browser-based machine learning for pen and pencil recognition.',
-    technologies: ['TypeScript', 'TensorFlow.js'],
-    art: 'ai',
-    icon: 'sparkles',
-    wordmark: 'P / P',
-    note: 'Personal project',
-    repositoryUrl: 'https://github.com/ItzmeFurina/AI_CLASSIFICATION_PEN_OR_PENCIL',
     screenshots: [
-      '/Pen_Pencil/1.jpeg',
-      '/Pen_Pencil/2.jpeg',
-      '/Pen_Pencil/3.jpeg',
-      '/Pen_Pencil/4.jpeg',
+      '/sleepTracker/1.png',
+      '/sleepTracker/2.png',
+      '/sleepTracker/3.png',
+      '/sleepTracker/4.png',
+      '/sleepTracker/5.png',
     ],
-  },
-  {
-    name: 'Unity Game Projects',
-    category: 'Game development',
-    description:
-      'A collection of game development projects exploring interactive experiences with Unity.',
-    technologies: ['Unity', 'C#'],
-    art: 'unity',
-    icon: 'code',
-    wordmark: 'PLAY',
-    note: 'Personal project',
   },
 ]
 

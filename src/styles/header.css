@@ -1,4 +1,15 @@
 
+.brand-avatar {
+  display: block;
+  width: 35px;
+  height: 35px;
+  flex: 0 0 35px;
+  object-fit: cover;
+  object-position: center 42%;
+  border: 1px solid var(--accent-dim);
+  border-radius: 50%;
+  box-shadow: 0 0 0 2px var(--accent-soft);
+}
 
 .site-header {
   position: sticky;
