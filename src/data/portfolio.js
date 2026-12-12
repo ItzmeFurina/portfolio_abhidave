@@ -183,6 +183,7 @@ export const projects = [
     wordmark: '2D GAME',
     cardImage: '/2dGame/6.png',
     note: 'Personal project',
+    repositoryUrl: 'https://github.com/ItzmeFurina/2DGAME',
     screenshots: [
       '/2dGame/1.png',
       '/2dGame/2.png',
