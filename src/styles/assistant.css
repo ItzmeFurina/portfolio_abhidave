@@ -24,7 +24,7 @@
   gap: 9px;
   min-height: 50px;
   padding: 0 17px;
-  color: #141615;
+  color: var(--accent-foreground);
   border: 1px solid var(--accent);
   border-radius: 999px;
   background: var(--accent);
@@ -130,7 +130,7 @@
   align-items: center;
   gap: 6px;
   color: var(--assistant-muted);
-  font-size: 11px;
+  font-size: 13px;
 }
 
 .lhaira-heading i {
@@ -208,7 +208,7 @@
 }
 
 .lhaira-message-row.user .lhaira-message {
-  color: #131613;
+  color: var(--accent-foreground);
   border-color: var(--accent);
   border-radius: 13px 4px 13px 13px;
   background: var(--accent);
@@ -244,7 +244,7 @@
 .lhaira-suggestions > span {
   margin: 1px 0 2px;
   color: var(--assistant-muted);
-  font-size: 11px;
+  font-size: 13px;
   font-weight: 600;
   letter-spacing: .04em;
   text-transform: uppercase;
@@ -259,7 +259,7 @@
   background: transparent;
   cursor: pointer;
   font: inherit;
-  font-size: 11px;
+  font-size: 13px;
   line-height: 1.35;
   text-align: left;
   transition: color .18s ease, border-color .18s ease, background .18s ease;
@@ -338,7 +338,7 @@
   width: 42px;
   height: 42px;
   place-items: center;
-  color: #131613;
+  color: var(--accent-foreground);
   border: 1px solid var(--accent);
   border-radius: 9px;
   background: var(--accent);
@@ -361,7 +361,7 @@
   margin: 0;
   padding: 0 12px 10px;
   color: var(--assistant-muted);
-  font-size: 10px;
+  font-size: 13px;
   line-height: 1.4;
   text-align: center;
 }

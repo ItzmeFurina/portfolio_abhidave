@@ -50,7 +50,7 @@ export const certificates = [
   },
   {
     title: 'DFSS Green Belt Certification',
-    organization: 'Issuer not stated',
+    organization: 'MF Treinamentos',
     dateIssued: 'October 26, 2026',
     description:
       'Certificate documenting completion of a 20-hour Design for Six Sigma Green Belt training and passing the final test.',

@@ -33,7 +33,9 @@ export default function ContactSection({ profile }) {
             <div className="contact-actions">
               <a
                 className="button button-primary"
-                href={`mailto:${profile.email}?subject=${encodeURIComponent('Internship opportunity')}`}
+                href={`https://mail.google.com/mail/?view=cm&fs=1&to=${encodeURIComponent(profile.email)}&su=${encodeURIComponent('Internship opportunity')}`}
+                target="_blank"
+                rel="noreferrer"
               >
                 Start a conversation <ArrowUpRightIcon />
               </a>

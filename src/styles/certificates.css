@@ -64,7 +64,7 @@
 
 .certificate-number {
   color: var(--quiet);
-  font: 12px var(--mono);
+  font: 13px var(--mono);
 }
 
 .certificate-issuer {
@@ -87,7 +87,7 @@
 .certificate-date {
   display: block;
   color: var(--accent-text);
-  font-size: 12px;
+  font-size: 13px;
   line-height: 1.5;
   margin-bottom: 8px;
 }

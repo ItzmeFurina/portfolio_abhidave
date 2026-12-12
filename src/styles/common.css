@@ -22,7 +22,7 @@
   height: 35px;
   display: grid;
   place-items: center;
-  color: #141615;
+  color: var(--accent-foreground);
   background: var(--accent);
   border-radius: 9px;
   font-size: 16px;
@@ -31,11 +31,7 @@
 }
 
 .brand-mark span {
-  color: #fff;
-}
-
-:root[data-theme='light'] .brand-mark span {
-  color: #141615;
+  color: var(--accent-foreground);
 }
 
 .brand-name {
@@ -100,7 +96,7 @@
 }
 
 .button-primary {
-  color: #131613;
+  color: var(--accent-foreground);
   background: var(--accent);
   border: 1px solid var(--accent);
 }

@@ -48,7 +48,7 @@
   align-items: center;
   gap: 8px;
   color: var(--quiet);
-  font-size: 12px;
+  font-size: 13px;
 }
 
 .education-dot {
@@ -127,7 +127,7 @@
     bottom: 15px;
     flex-wrap: wrap;
     gap: 5px;
-    font-size: 12px;
+    font-size: 13px;
   }
 
   .achievement-card {
