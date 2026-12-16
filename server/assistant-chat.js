@@ -18,6 +18,9 @@ const FREE_GEMINI_MODELS = [
   'gemini-4-hydrogen',
   'gemini-3.8-flash',
   'gemini-3.6-flash',
+  'gemini-3.5-flash-lite',
+  'gemini-3.1-flash-lite',
+  'gemini-3-flash-preview',
 ]
 
 const projectDetails = {
@@ -281,6 +284,7 @@ export async function handleAssistantChat(request, response) {
           headers: {
             'x-goog-api-key': apiKey,
             'Content-Type': 'application/json',
+            'Api-Revision': '2026-05-20',
           },
           body: JSON.stringify({
             model,
@@ -310,6 +314,7 @@ export async function handleAssistantChat(request, response) {
       if (!apiResponse.ok) {
         console.error(`Gemini model ${model} returned HTTP ${apiResponse.status}.`)
         if (apiResponse.status === 429) continue
+        if ([500, 502, 503, 504].includes(apiResponse.status)) continue
         if (apiResponse.status === 401 || apiResponse.status === 403) {
           return sendJson(response, 503, {
             error: 'Gemini rejected this API key or project. Check the key and project in Google AI Studio.',
@@ -341,8 +346,8 @@ export async function handleAssistantChat(request, response) {
 
     return sendJson(response, 503, {
       error: modelTimedOut
-        ? 'Free-tier Gemini models are currently rate-limited or too slow to respond. Please wait and try again.'
-        : 'Free-tier quota reached for all available Gemini models. Please wait for a quota reset and try again.',
+        ? 'Gemini models are temporarily too slow to respond. Please wait and try again.'
+        : 'Gemini is temporarily unavailable or has reached the free-tier limit. Please wait and try again.',
     })
   } catch (error) {
     console.error('Gemini provider request failed:', error instanceof Error ? error.message : 'Unknown error')
